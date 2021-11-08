@@ -27,7 +27,7 @@ OceanBase Database supports the entire core business of Alipay and the core syst
 
 ## Quick start
 
-Refer to the [Get Started guide](docs/docs/docs-en/quick-start-en.md) to try out OceanBase Database.
+Refer to the [Get Started guide](https://open.oceanbase.com/quickStart) to try out OceanBase Database.
 
 ## Documentation
 
@@ -57,54 +57,15 @@ OceanBase Database is under [MulanPubL - 2.0](https://license.coscl.org.cn/Mulan
 | Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 
-## How to build
+## Developer Manual
 
-### Preparation
+1. [How to build](developer/how_to_build.md)
+2. [How to setup IDE](developer/how_to_setup_ide.md)
+3. [How to contribute](developer/how_to_contribute.md)
+4. [How to modify document](developer/how_to_modify_docs.md)
 
-Before building, you need to confirm that your device has installed the necessary software.
 
-#### Fedora based (, including CentOS, Fedora, OpenAnolis, RedHat, UOS, etc.)
 
-```sh
-yum install git wget rpm* cpio make glibc-devel glibc-headers binutils
-```
-
-#### Debian based (, including Debian, Ubuntu, etc.)
-
-```sh
-apt-get install git wget rpm rpm2cpio cpio make build-essential binutils
-```
-
-#### SUSE based (, including SUSE, openSUSE, etc.)
-
-```sh
-zypper install git wget rpm cpio make glibc-devel binutils
-```
-
-### debug mode
-
-```bash
-bash build.sh debug --init --make
-```
-
-### release mode
-
-```bash
-bash build.sh release --init --make
-```
-
-### RPM packages
-
-```bash
-bash build.sh rpm --init && cd build_rpm && make -j16 rpm
-```
-
-## Contributing
-
-Contributions are warmly welcomed and greatly appreciated. Here are a few ways you can contribute:
-
-- Raise us an [issue](https://github.com/oceanbase/oceanbase/issues).
-- Submit Pull Requests. For details, see [How to contribute](CONTRIBUTING.md).
 
 ## Support
 
@@ -113,3 +74,7 @@ In case you have any problems when using OceanBase Database, welcome reach out f
 - [GitHub Issue](https://github.com/oceanbase/oceanbase/issues)
 - [Official Website](https://open.oceanbase.com/)
 - Knowledge base [Coming soon]
+
+## Roadmap
+
+Please refer to [Roadmap](roadmap.md) for details. 
