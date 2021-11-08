@@ -15,7 +15,7 @@ clang-format是clang（一个面向C系语言的轻量级编译器）中一个�
 
 ## STEP 2
 在setting中对Clang_format_style进行设置, 确认C/C++扩展的配置Clang_format_style 设置成file （此处默认是file，如果不放心可以检查一下）;
-<img src="images/developer/vscode1.png">
+<img src="images/developer/vscode2.png">
 
 ## STEP 3
 将准备好的[.clang-format](https://raw.githubusercontent.com/oceanbase/oceanbase/master/.clang-format)文件拷贝到工程目录下（部分项目工程目录下已存在）
