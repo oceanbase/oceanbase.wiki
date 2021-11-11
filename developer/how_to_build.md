@@ -1,3 +1,5 @@
+## OS compatibility list
+
 | OS | Ver. | Arch | Compilable | Package Deployable | Compiled Binary Deployable | Mysqltest Passed |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Alibaba Cloud Linux | 2.1903 | x86_64 | ✅ | ✅ | ✅ | ✅ |
@@ -21,8 +23,8 @@ Before building, you need to confirm that your device has installed the necessar
 
 #### Redhat based (, including CentOS, Fedora, OpenAnolis, RedHat, UOS, etc.)
 
-```sh
-yum install git wget rpm* cpio make glibc-devel glibc-headers binutils
+```
+sh yum install git wget rpm* cpio make glibc-devel glibc-headers binutils
 ```
 
 #### Debian based (, including Debian, Ubuntu, etc.)
