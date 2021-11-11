@@ -73,14 +73,14 @@
 #
 修改尚未加入提交（使用 "git add" 和/或 "git commit -a"）
 ```
-备注: ${修改文件}, 
+备注: ${修改文件}为修改文件
 然后 
 ```
 git add ${修改文件}
 git commit -m "fixed ${issue_number}, xxxxxxx"
 git push origin issue${issue_number}
 ```
-备注: ${issue_number}
+备注: ${issue_number}为issue的number
 commit的comments 需要带上"fixed ${issue_number}", 这样可以将issue number 和pull request 关联起来
 然后
 ​

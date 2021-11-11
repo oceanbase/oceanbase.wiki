@@ -1,3 +1,17 @@
+| OS | Ver. | Arch | Compilable | Package Deployable | Compiled Binary Deployable | Mysqltest Passed |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Alibaba Cloud Linux | 2.1903 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| CentOS | 7.2, 8.3 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| Debian | 9.8, 10.9 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| Fedora | 33 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| MacOS | any | x86_64 | ❌ | ❌ | ❌ | ❌ |
+| openSUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| OpenAnolis | 8.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| SUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+
+
 ## How to build
 This document will show how to build oceanbase. 
 
