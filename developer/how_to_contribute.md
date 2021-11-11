@@ -19,7 +19,7 @@
 <img src="images/developer/contributor2.png" >
 
 
-3. 准备编译环境, 参考文档  [https://github.com/oceanbase/oceanbase#how-to-build](https://github.com/oceanbase/oceanbase#how-to-build)
+3. 准备编译环境, 参考文档  [how-to-build](https://github.com/oceanbase/oceanbase/wiki/how_to_build)
 
 
 
