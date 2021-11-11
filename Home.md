@@ -59,12 +59,12 @@ OceanBase Database is under [MulanPubL - 2.0](https://license.coscl.org.cn/Mulan
 
 ## Developer Manual
 
-1. [How to build](wiki/developer/how_to_build)
-2. [How to setup IDE](wiki/developer/how_to_setup_ide)
-3. [How to contribute](wiki/developer/how_to_contribute)
-4. [How to modify document](wiki/developer/how_to_modify_docs)
-5. [How to debug OceanBase](wiki/developer/how_to_debug)
-6. [How to run test](wiki/developer/how_to_test)
+1. [How to build](wiki/how_to_build)
+2. [How to setup IDE](wiki/how_to_setup_ide)
+3. [How to contribute](wiki/how_to_contribute)
+4. [How to modify document](wiki/how_to_modify_docs)
+5. [How to debug OceanBase](wiki/how_to_debug)
+6. [How to run test](wiki/how_to_test)
 
 
 
