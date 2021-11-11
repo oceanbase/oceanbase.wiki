@@ -65,6 +65,7 @@ OceanBase Database is under [MulanPubL - 2.0](https://license.coscl.org.cn/Mulan
 4. [How to modify document](wiki/how_to_modify_docs)
 5. [How to debug OceanBase](wiki/how_to_debug)
 6. [How to run test](wiki/how_to_test)
+7. [How to fix one_bug](wiki/how_to_fix_bug)
 
 
 
@@ -79,4 +80,4 @@ In case you have any problems when using OceanBase Database, welcome reach out f
 
 ## Roadmap
 
-Please refer to [Roadmap](roadmap.md) for details. 
+Please refer to [Roadmap](wiki/roadmap) for details. 
