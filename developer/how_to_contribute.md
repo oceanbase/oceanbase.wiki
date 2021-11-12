@@ -23,13 +23,12 @@
 ## 准备工作
 
 1. 在https://github.com 上注册一个用户, 如果已经有了一个账户, 则跳过此步骤
-   1. 因为现在github 不允许, 通过用户名和密码提交代码, 需要用户自己 创建token 来提交代码, [https://docs.github.com/cn/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token](https://docs.github.com/cn/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
+   1. 因为现在github 不允许通过用户名和密码提交代码, 需要用户自己 创建token 来提交代码, [https://docs.github.com/cn/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token](https://docs.github.com/cn/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 2. fork https://github.com/oceanbase/oceanbase 到自己github账户下
 
 <img src="images/developer/contributor1.png" >
 
-如何已经fork 了代码, 
-在github 点击
+如果已经fork 了代码, 在github 点击
 <img src="images/developer/contributor2.png" >
 
 
