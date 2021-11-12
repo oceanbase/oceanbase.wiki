@@ -13,4 +13,14 @@
 7. [如何修bug](how_to_fix_bug)
 8. [RoadMap](roadmap)
 
-本文待续
+本文将介绍, 完成代码开发后, 如何做自我测试, 保证代码质量, OceanBase 有一整套完整测试, 但当前在开源外部环境下, 比较难部署和自动化测试, 目前放出来完成最简单的单元测试, 未来会增加cicd 甚至一些简单的集成测试, 如sqllancer等等. 未来待补充. 
+
+
+## 单元测试
+前提条件, 需要已经完整编译了源码, 参考[如何编译OceanBase源码](how_to_build). 
+```
+# cd build_debug/unittest/
+#make -j 4
+#./run_tests.sh
+```
+整个过程, 需要1个小时 
