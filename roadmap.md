@@ -44,8 +44,9 @@ OceanBase 社区版发布节奏:
 
 ## 3.1.1 
 3.1.1 has been released on 2021/10/12. 
-详情参考 https://github.com/oceanbase/oceanbase/releases/tag/v3.1.1_CE
-中文参考 https://open.oceanbase.com/articles/8600124
+
+ * 详情参考 https://github.com/oceanbase/oceanbase/releases/tag/v3.1.1_CE
+ * 中文参考 https://open.oceanbase.com/articles/8600124
 
 ### 内核
 * 增强 MySQL 的兼容性
