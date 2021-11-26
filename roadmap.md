@@ -27,7 +27,7 @@ OceanBase 社区版发布节奏:
 * OCP 支持社区版, [DB 管控平台OCP](https://www.oceanbase.com/docs/oceanbase-cloud-platform/oceanbase-cloud-platform/V3.1.2/product-updates) 开放binary, 支持OceanBase社区版. 
 * ODC 支持社区版, [OceanBase 开发者中心ODC](https://www.oceanbase.com/docs/oceanbase-developer-center/odc/V3.2.1/what-is-oceanbase-developer-center) 开放binary, 支持OceanBase社区版. 
 * 引入性能诊断工具, 对开源企业用户定位性能问题，提前发现使用不当造成的性能风险
-* OB 导入导出工具开源, OBLoader & OBDumper,  百亿数据2小时加载. 
+* 开放OB 导入导出工具, OBLoader & OBDumper,  百亿数据2小时加载. 
 * OBAgent 支持ob error 日志告警: 让OB error 对接Prometheus + Alertmanager
 * ob_admin 二期: slog_tool -- 解析slog 日志, archive_tool -- 解析归档日志,  dumpsst -- 解析数据文件(block_file), dump_backup -- 解析物理备份/恢复元数据和数据宏块
 
