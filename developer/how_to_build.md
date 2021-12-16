@@ -70,5 +70,6 @@ bash build.sh release --init --make
 ### RPM packages
 
 ```bash
+sudo yum install rpm-build
 bash build.sh rpm --init && cd build_rpm && make -j16 rpm
 ```
