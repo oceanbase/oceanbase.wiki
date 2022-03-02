@@ -11,6 +11,7 @@ OceanBase 社区版发布节奏:
 <img src="images/roadmap1.jpg">
 
 ## 3.1.2 
+
 计划2021年12月release. 
  * 英文参考 https://github.com/oceanbase/oceanbase/releases/tag/v3.1.2_CE
  * 中文参考 https://open.oceanbase.com/blog/10900168
