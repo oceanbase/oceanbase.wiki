@@ -46,13 +46,13 @@ yum install git wget rpm* cpio make glibc-devel glibc-headers binutils m4
 #### Debian based (, including Debian, Ubuntu, etc.)
 
 ```
-apt-get install git wget rpm rpm2cpio cpio make build-essential binutils
+apt-get install git wget rpm rpm2cpio cpio make build-essential binutils m4
 ```
 
 #### SUSE based (, including SUSE, openSUSE, etc.)
 
 ```
-zypper install git wget rpm cpio make glibc-devel binutils
+zypper install git wget rpm cpio make glibc-devel binutils m4
 ```
 
 ### debug mode
