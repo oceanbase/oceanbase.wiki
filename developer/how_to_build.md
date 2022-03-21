@@ -40,7 +40,7 @@ Before building, you need to confirm that your device has installed the necessar
 #### Redhat based (, including CentOS, Fedora, OpenAnolis, RedHat, UOS, etc.)
 
 ```
-yum install git wget rpm* cpio make glibc-devel glibc-headers binutils
+yum install git wget rpm* cpio make glibc-devel glibc-headers binutils m4
 ```
 
 #### Debian based (, including Debian, Ubuntu, etc.)
