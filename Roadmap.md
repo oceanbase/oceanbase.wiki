@@ -36,11 +36,11 @@ This version has been released on 12/31/2021.
 
 - [
 ](https://mp.weixin.qq.com/s/lGoT1CgyxFUrCapBHTc8IA)
-- 2022/4 通过CloudCanal 全量及增量同步 [对接CloudCanal](https://github.com/oceanbase/tutorials-doc/blob/V1.0.0/zh-CN/4.4-0-migrate-data-to-an-oceanbase-database/14.4-13-how-to-use-cloudcanal-to-migrate-and-realtime-sync-data-to-oceanbase.md)
+- 2022/6 统信软件操作系统默认集成
 - 2022/5 通过Chunjun(原flinkx) [对接Chunjun](https://github.com/DTStack/chunjun/)
 - 2022/5 对接南京基石数据智能运维平台[D-smart大师问诊软件](https://github.com/oceanbase/oceanbase/wiki/www.dfcdata.com.cn)
 ### 已经完成
-
+- 2022/4 通过CloudCanal 全量及增量同步 [对接CloudCanal](https://github.com/oceanbase/tutorials-doc/blob/V1.0.0/zh-CN/4.4-0-migrate-data-to-an-oceanbase-database/14.4-13-how-to-use-cloudcanal-to-migrate-and-realtime-sync-data-to-oceanbase.md)
 - 2022/4 [大数据流水线系统Piflow 完成和OB 对接](https://mp.weixin.qq.com/s/lGoT1CgyxFUrCapBHTc8IA)
 - 2022/3 通过Flink CDC 全量及增量同步 [对接Flink CDC](https://github.com/ververica/flink-cdc-connectors/pull/778)
 - 2022/3 通过otter 双向实时同步 [对接otter](https://github.com/alibaba/otter)
