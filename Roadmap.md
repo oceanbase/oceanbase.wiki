@@ -33,9 +33,6 @@ This version has been released on 12/31/2021.
 
 ## 生态合作
 ### 对接中
-
-- [
-](https://mp.weixin.qq.com/s/lGoT1CgyxFUrCapBHTc8IA)
 - 2022/6 统信软件操作系统默认集成
 - 2022/5 通过Chunjun(原flinkx) [对接Chunjun](https://github.com/DTStack/chunjun/)
 - 2022/5 对接南京基石数据智能运维平台[D-smart大师问诊软件](https://github.com/oceanbase/oceanbase/wiki/www.dfcdata.com.cn)
