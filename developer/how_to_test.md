@@ -23,4 +23,14 @@
 #make -j 4
 #./run_tests.sh
 ```
-整个过程, 需要1个小时 
+整个过程, 需要1个小时。
+
+### 运行特定单元测试用户
+
+如果需要运行某个特定的单元测试，可以找到对应单元测试所在的目录，编译后，运行对应的二进制文件即可。下面以 `test_base64_encode` 为例说明。
+`test_base64_encode` 测试在 `unittest/sql/common` 目录下，执行步骤：
+```
+1. cd build_debug/unittest/sql/common
+2. make
+3. ./test_base64_encode
+```
