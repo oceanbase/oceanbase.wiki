@@ -1,12 +1,12 @@
 # How to use this image
 
-You can deploy OceanBase databases by using many methods. But Docker is the easiest method. This repository gives you an oceanbase-standalone image for deploying OceanBase database by using Docker. oceanbase-standalone is a standalone test image for OceanBase Database. By default, this image deploys an instance of the largest size according to the current container. You can also deploy a mini standalone instance through the environment variable MINI_MODE.
+You can deploy [OceanBase](https://github.com/oceanbase/oceanbase) databases by using many methods. But Docker is the easiest method. This repository gives you an [oceanbase-standalone](https://hub.docker.com/r/oceanbase/oceanbase-ce) image for deploying OceanBase database by using Docker. oceanbase-standalone is a standalone test image for OceanBase Database. By default, this image deploys an instance of the largest size according to the current container. You can also deploy a mini standalone instance through the environment variable MINI_MODE.
 
 ## Prerequisite
 
 Before you deploy oceanbase-standalone image, do a check of these:
 
-- Make sure that your machine has at least 2 physical core and 10GB memory.
+- Make sure that your machine has enough resource that can execute at least 2 phycical core and 8GB memory.
 - Your machine has installed these applications:
 
     Application | Recommended version | Documentation
@@ -20,10 +20,10 @@ To start an OceanBase instance, run this command:
 
 ```bash
 # deploy an instance of the largest size according to the current container
-docker run -p 2881:2881 --name obstandalone -d oceanbase/oceanbase-ce-standalone
+docker run -p 2881:2881 --name obstandalone -d oceanbase/oceanbase-ce
 
 # deploy mini standalone instance
-docker run -p 2881:2881 --name obstandalone -e MINI_MODE=1 -d oceanbase/oceanbase-ce-standalone
+docker run -p 2881:2881 --name obstandalone -e MINI_MODE=1 -d oceanbase/oceanbase-ce
 ```
 
 Two to five minutes are necessary for the boot procedure. To make sure that the boot procedure is successful, run this command:
@@ -72,11 +72,11 @@ Variable name | Default value | Description
 MINI_MODE | false | If ture, will use mini mode to deploy OceanBase Database instance, it should be used only for research/study/evaluation.  DO NOT use it for production or performance testing.
 OB_HOME_PATH | /root/ob | Home path for an OceanBase Database instance.
 OB_MYSQL_PORT | 2881 | The MySQL protocol port for an OceanBase Database instance.
+OB_RPC_PORT | 2882 | The RPC communication port for an OceanBase Database instance.
 OB_DATA_DIR | empty | The directory for data storage. The default value is $OB_HOME_PATH/store.
 OB_REDO_DIR | empty | The directory for clog, ilog, and slog. The default value is the same as the OB_DATA_DIR value.
-OB_RPC_PORT | 2882 | The RPC communication port for an OceanBase Database instance.
 OB_ROOT_PASSWORD | empty |  The password for the system tenant in an OceanBase Database instance.
-OB_CLUSTER_NAME | mini-ce | Instance name for OceanBase Database instance. OBD uses this value as its cluster name.
+OB_CLUSTER_NAME |obcluster | Instance name for OceanBase Database instance. OBD uses this value as its cluster name.
 OB_TENANT_NAME | test | The default initialized general tenant name for an OceanBase Database instance.
 
 ## Run the Sysbench script
@@ -84,5 +84,5 @@ OB_TENANT_NAME | test | The default initialized general tenant name for an Ocean
 oceanbase-standalone image installs the Sysbench tool by default. And the Sysbench tool is configured. You can run these commands in sequence to run the Sysbench script with the default configurations.
 
 ```bash
-docker exec -it obstandalone obd test sysbench [OB_CLUSTER_NAME]
+docker exec -it obstandalone obd test sysbench obcluster
 ```
