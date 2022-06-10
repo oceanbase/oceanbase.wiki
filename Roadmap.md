@@ -1,7 +1,7 @@
 # Roadmap
 
 OceanBase 社区版发布节奏:
-1. 每年一个大版本release, 3个月一个feature版本, 每个月一个bug fix 版本(bp 版本).  
+1. 每2年一个大版本release, 3个月一个feature版本, 每个月一个bug fix 版本(bp 版本).  
   * 大版本发布即为架构发生升级, 版本升级类似MySQL 5.7 升级到MySQL 8.0, 需要做数据迁移操作. 
   * feature版本即为发布了众多feature或大feature, 本地手动冷升级(本地重启)或者通过OCP 热升级(不停服务). 
   * bp 版本即为纯bug fix 版本, 版本升级直接替换binary 即可, 可以使用ODP直接binary 替换或使用OCP 热升级. 
