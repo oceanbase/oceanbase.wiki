@@ -33,7 +33,7 @@ This version has been released on 12/31/2021.
 
 ## 生态合作
 ### 对接中
-- 2022/5 [navicate](https://www.navicat.com/en/)
+- 2022/5 [navicat](https://www.navicat.com/en/)
 - 2022/6 [CNCF Sealer](https://github.com/oceanbase/oceanbase/issues/906) 
 - 2022/6 统信软件操作系统默认集成
 - 2022/5 通过Chunjun(原flinkx) [对接Chunjun](https://github.com/DTStack/chunjun/)
