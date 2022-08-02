@@ -1,6 +1,3 @@
-
-# 《OceanBase Develop Manual》: how to build OceanBase source code
-
 The article is a guidance about how to build OceanBase source code. 
 
 ## OS compatibility list
