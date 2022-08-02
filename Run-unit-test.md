@@ -1,5 +1,5 @@
 ## Before start
-If you want to run unit testing, you need to compile the source code completely. For how to compile the source code, please refer to [how to build](https://github.com/oceanbase/oceanbase/wiki/how_to_build)
+If you want to run unit testing, you need to compile the source code completely. For how to compile the source code, please refer to [Build from source code](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code)
 ## How to start
 ### run all unittest
 If we debug build OceanBase project，we need to open debug_build folder and execute build command just like：
