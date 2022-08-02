@@ -60,9 +60,7 @@ OceanBase Database is under [MulanPubL - 2.0](http://license.coscl.org.cn/MulanP
 | UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 
 ## Contributing
-
-Refer [How to contribute](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase)
-
+See [How to contribute](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase) for details
 
 ## Support
 
