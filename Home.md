@@ -59,11 +59,9 @@ OceanBase Database is under [MulanPubL - 2.0](http://license.coscl.org.cn/MulanP
 | Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 
-## Developer Manual
+## Contributing
 
 Refer [How to contribute](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase)
-
-
 
 
 ## Support
