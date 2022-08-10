@@ -21,11 +21,13 @@ rm -rf store/
 mkdir store
 mkdir store/ilog
 mkdir store/clog
+mkdir store/slog
 mkdir store/sstable
 
 ulimit -n 655350
 ulimit -c unlimited
 ulimit -s 8192
+ulimit -u unlimited
 
 $observer_binary -P $rpc_port -p $mysql_port -n $name -d `pwd`/store -z zone1 -c 1 -l INFO -i lo -r $ip:$rpc_port:$mysql_port -o memory_limit=200G,cache_wash_threshold=1G,net_thread_count=24,cpu_quota_concurrency=2,minor_freeze_times=10,cpu_count=64,major_freeze_duty_time=Disable,schema_history_expire_time=1d,workers_per_cpu_quota=10,enable_separate_sys_clog=FALSE,_flush_clog_aggregation_buffer_timeout=1ms,_clog_aggregation_buffer_amount=4,datafile_disk_percentage=50,__min_full_resource_pool_memory=268435456,system_memory=20G,trace_log_slow_query_watermark=10s,datafile_size=10G,enable_merge_by_turn=FALSE,stack_size=512K,enable_record_trace_log=False,system_trace_level=0,enable_sql_audit=False,enable_perf_event=False,_ob_enable_prepared_statement=True
 
