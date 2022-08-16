@@ -2,8 +2,6 @@ GDB is a great tools for debugging. Here we give a few steps for advice.
 1. find the pid of observer
 `ps -ef | grep observer`
 
-![image](https://user-images.githubusercontent.com/18351861/184635077-18818258-7c32-4af0-979a-d28915bbf8c8.png)
-
 2. gdb attach PID
 ```
 cd ~/path_of_ob_dir
