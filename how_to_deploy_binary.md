@@ -1,4 +1,4 @@
-## A easy deploy script to deploy your oceanbase
+## An easy deploy script to deploy your oceanbase
 First build your oceanbase source code.
 
 Then run the script and configure {Your_Binary_Path}
