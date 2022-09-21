@@ -10,19 +10,19 @@ We provide three different test modes, they are Full test、Single suite test an
 ### Full test
 If you want to execute all test cases under the path of mysql_test/test_suite,  you can use the command as follows: 
 ```cpp
-tools/deploy/mysql_test/
+cd tools/deploy/mysql_test/
 obd test mysqltest <deploy name> --all
 ```
 ### Single suite test
 If you want to execute the test cases in the suite specified under mysql_test/test_suite,  takes testing ./mysql_test/test_suite/alter as example,  you can use the command as follows
 ```cpp
-tools/deploy/mysql_test/
+cd tools/deploy/mysql_test/
 obd test mysqltest <deploy name> --suite=alter
 ```
 ### Single case test
 If you want to test a special case, such as mysql_test/test_suite/alter/t/alter_log_archive_option.test,  the command is as follows:
 ```cpp
-tools/deploy/mysql_test/
+cd tools/deploy/mysql_test/
 obd test mysqltest <deploy name> --test-dir ./mysql_test/test_suite/alter/t --result-dir ./mysql_test/test_suite/alter/r --test-set alter_log_archive_option
 ```
 ### Parameter Description
