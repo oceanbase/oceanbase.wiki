@@ -56,6 +56,7 @@ OceanBase Database is under [MulanPubL - 2.0](http://license.coscl.org.cn/MulanP
 | openSUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | OpenAnolis | 8.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | SUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| TencentOS | 3.1 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 
