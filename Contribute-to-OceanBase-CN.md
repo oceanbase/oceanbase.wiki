@@ -1,0 +1,93 @@
+# OceanBase 贡献指南
+OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期待携手开启思维碰撞之旅。无论是文档格式调整或文字修正、问题修复还是增加新功能，都是对 OceanBase 社区参与和贡献方式之一，立刻开启您的 First Contribution 吧！
+
+## 阅读建议
+对于初次贡献者，建议阅读：
+1. [如何找到一个合适的issue](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN#%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E4%B8%80%E4%B8%AA%E5%90%88%E9%80%82issue)
+2. [代码贡献流程](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN#%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E4%B8%80%E4%B8%AA%E5%90%88%E9%80%82issue)
+
+对于问题修复的贡献者，除了上述的内容，还建议建议阅读：
+1. [如何编译](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code)
+2. 如何部署编译产物
+3. 如何进行测试验证
+4. 如何进行问题调试
+
+对于增加新功能的贡献者，除了上述的内容，还建议阅读：
+1. OceanBase源码解读；
+2. 如何配置IDE；
+
+## 如何找到一个合适issue
+* 通过[good first issue](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)标签可以找到适合新手入门的issue
+* 通过`bug`/`new feature`找到当前版本的bug和建议添加的功能
+找到合适的issue之后，可以在issue下回复`/assign` 将issue分配给自己，并添加`developing`标签，这个标签表示当前这个issue在编码开发中
+
+## 代码贡献流程
+以centos7操作系统为例
+### 1. Fork 项目仓库
+1.  访问项目的 [GitHub 地址](https://github.com/oceanbase/oceanbase)。 
+2.  点击 Fork 按钮创建远程分支。 
+### 2. 配置本地环境变量
+```
+working_dir=$HOME/workspace # 定义工作目录
+user={GitHub账户名} # 定义github用户名
+```
+
+### 3. 克隆代码
+```
+mkdir -p $working_dir
+cd $working_dir
+git clone git@github.com:$user/oceanbase.git
+# 也可以使用: git clone https://github.com/$user/oceanbase.git
+
+# 添加上游分支
+cd $working_dir/oceanbase
+git remote add upstream git@github.com:oceanbase/oceanbase.git
+# 或: git remote add upstream https://github.com/oceanbase/oceanbase.git
+
+# 为上游分支设置 no_push
+git remote set-url --push upstream no_push
+
+# 确认远程分支有效
+git remote -v
+```
+ 
+### 4：创建新分支
+```
+# 更新本地 master 分支。 
+cd $working_dir/oceanbase
+git fetch upstream
+git checkout master
+git rebase upstream/master
+git checkout -b {new-branch-name} # 基于本地 master 分支创建新分支，按照bugfix或者new feature取个有意义的名字。 
+```
+ 
+### 5：开发
+在 {new-branch-name} 上开发并保存更改
+
+### 6：提交代码
+```
+# 检查本地文件状态
+git status
+
+# 添加您希望提交的文件
+# 如果您希望提交所有更改，直接使用 `git add .`
+git add <file> ... 
+git commit -m "commit-message: update the xx"
+
+# 在开发分支执行以下操作
+git fetch upstream
+git rebase upstream/master
+git push -u origin new-branch-name
+```
+
+### 7：创建 PR
+1.  访问您 Fork 的仓库。 
+2.  单击 new-branch-name 分支旁的 Compare & pull request 按钮。
+
+### 8. 签署 CLA 协议
+签署[Contributor License Agreement (CLA)](https://cla-assistant.io/oceanbase/oceanbase) ；在提交 Pull Request 的过程中需要签署后才能进入下一步流程。如果没有签署，在提交流程会有如下报错：
+
+![image](https://user-images.githubusercontent.com/5435903/204097095-6a19d2d1-ee0c-4fb6-be2d-77f7577d75d2.png)
+
+### 9. 代码审查与合并
+有review、合并权限的维护者，会帮助开发者进行代码review；review意见通过后，后续的操作都会由维护者进行，包括运行CI测试（目前包括centos和ubuntu的编译）等，最终代码会有维护者通过后合入
