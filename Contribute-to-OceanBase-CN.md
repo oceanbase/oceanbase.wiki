@@ -31,7 +31,6 @@ OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期�
 working_dir=$HOME/workspace # 定义工作目录
 user={GitHub账户名} # 定义github用户名
 ```
-
 ### 3. 克隆代码
 ```
 mkdir -p $working_dir
@@ -50,7 +49,6 @@ git remote set-url --push upstream no_push
 # 确认远程分支有效
 git remote -v
 ```
- 
 ### 4：创建新分支
 ```
 # 更新本地 master 分支。 
@@ -60,10 +58,8 @@ git checkout master
 git rebase upstream/master
 git checkout -b {new-branch-name} # 基于本地 master 分支创建新分支，按照bugfix或者new feature取个有意义的名字。 
 ```
- 
 ### 5：开发
 在 {new-branch-name} 上开发并保存更改
-
 ### 6：提交代码
 ```
 # 检查本地文件状态
@@ -79,15 +75,12 @@ git fetch upstream
 git rebase upstream/master
 git push -u origin new-branch-name
 ```
-
 ### 7：创建 PR
 1.  访问您 Fork 的仓库。 
 2.  单击 new-branch-name 分支旁的 Compare & pull request 按钮。
-
 ### 8. 签署 CLA 协议
 签署[Contributor License Agreement (CLA)](https://cla-assistant.io/oceanbase/oceanbase) ；在提交 Pull Request 的过程中需要签署后才能进入下一步流程。如果没有签署，在提交流程会有如下报错：
 
 ![image](https://user-images.githubusercontent.com/5435903/204097095-6a19d2d1-ee0c-4fb6-be2d-77f7577d75d2.png)
-
 ### 9. 代码审查与合并
 有review、合并权限的维护者，会帮助开发者进行代码review；review意见通过后，后续的操作都会由维护者进行，包括运行CI测试（目前包括centos和ubuntu的编译）等，最终代码会有维护者通过后合入
