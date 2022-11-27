@@ -2,19 +2,17 @@
 OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期待携手开启思维碰撞之旅。无论是文档格式调整或文字修正、问题修复还是增加新功能，都是对 OceanBase 社区参与和贡献方式之一，立刻开启您的 First Contribution 吧！
 
 ## 阅读建议
-对于初次贡献者，建议阅读：
+对于仅修改文档、注释、日志、错误信息等文本类的贡献者（适合新手入门），建议阅读：
 1. [如何找到一个合适的issue](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN#%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E4%B8%80%E4%B8%AA%E5%90%88%E9%80%82issue)
 2. [代码贡献流程](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN#%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E4%B8%80%E4%B8%AA%E5%90%88%E9%80%82issue)
 
-对于问题修复的贡献者，除了上述的内容，还建议建议阅读：
+对于问题修复，新增功能的贡献者，除了上述的内容，还建议建议阅读：
 1. [如何编译](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code)
 2. 如何部署编译产物
 3. 如何进行测试验证
 4. 如何进行问题调试
-
-对于增加新功能的贡献者，除了上述的内容，还建议阅读：
-1. OceanBase源码解读；
-2. 如何配置IDE；
+5. OceanBase源码解读；(高阶）
+6. 如何配置IDE；（高阶）
 
 ## 如何找到一个合适issue
 * 通过[good first issue](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)标签可以找到适合新手入门的issue
