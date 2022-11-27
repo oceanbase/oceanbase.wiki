@@ -8,7 +8,7 @@ OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期�
 
 对于问题修复，新增功能的贡献者，除了上述的内容，还建议阅读：
 1. [如何编译](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code-CN)
-2. 如何部署编译产物
+2. [如何部署编译产生的ObServer](https://github.com/oceanbase/oceanbase/wiki/Deploy-Compiled-ObServer-CN)
 3. 如何进行测试验证
 4. 如何进行问题调试
 5. OceanBase源码解读；(高阶）
