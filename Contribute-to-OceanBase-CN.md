@@ -52,14 +52,15 @@ git remote -v
 ### 4：创建新分支
 ```
 # 更新本地 master 分支。 
+new_branch_name={issue_xxx} # 设定分支名，建议直接使用issue+id的命名
 cd $working_dir/oceanbase
 git fetch upstream
 git checkout master
 git rebase upstream/master
-git checkout -b {new-branch-name} # 基于本地 master 分支创建新分支，按照bugfix或者new feature取个有意义的名字。 
+git checkout -b $new_branch_name
 ```
 ### 5：开发
-在 {new-branch-name} 上开发并保存更改
+在新建的分支上完成开发
 ### 6：提交代码
 ```
 # 检查本地文件状态
@@ -73,11 +74,11 @@ git commit -m "commit-message: update the xx"
 # 在开发分支执行以下操作
 git fetch upstream
 git rebase upstream/master
-git push -u origin new-branch-name
+git push -u origin $new_branch_name
 ```
 ### 7：创建 PR
 1.  访问您 Fork 的仓库。 
-2.  单击 new-branch-name 分支旁的 Compare & pull request 按钮。
+2.  单击 {new_branch_name} 分支旁的 Compare & pull request 按钮。
 ### 8. 签署 CLA 协议
 签署[Contributor License Agreement (CLA)](https://cla-assistant.io/oceanbase/oceanbase) ；在提交 Pull Request 的过程中需要签署后才能进入下一步流程。如果没有签署，在提交流程会有如下报错：
 
