@@ -57,5 +57,6 @@ sudo yum install rpm-build
 bash build.sh rpm --init && cd build_rpm && make -j16 rpm
 ```
 说明：
+* `build.sh`后面的第一个参数是用来标志是编译类型(debug/release/rpm还有其他)，`build.sh`会根据编译类型的不同，生成对应的编译目录和编译选项；
 * `build.sh`中`--init`选项，表示自动下载编译依赖库，依赖库列表可以参见：[deps/init/oceanbase.el7.x86_64.deps](https://github.com/oceanbase/oceanbase/blob/master/deps/init/oceanbase.el7.x86_64.deps)，本步骤根据网络情况的不同，可能耗时20分钟到1个小时不等（持续优化中）
 * `build.sh`中`--make`选项，表示编译OceanBase项目，默认采用等同于当前机器CPU核数的线程数，可以通过自行指定`-j N`来修改，例如`bash build.sh debug --init --make -j 20`，预计4个物理核耗时15分钟，具体耗时根据编译线程数不同而不同；
