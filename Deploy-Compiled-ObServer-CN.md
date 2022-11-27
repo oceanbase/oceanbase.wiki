@@ -13,7 +13,7 @@ cd {your_oceanbase_project}/tools/deploy # 进入项目目录下的tools/deploy�
 * `obd.sh prepare` 会从你的编译目录（例如`build_debug`，如果多个编译目录同时存在，会选第一个），复制二进制文件并制作成镜像，然后跟进当前环境信息，生成默认配置文件
 * 如果需要修改端口、根目录等，可以通过编辑`single.yaml`文件
 
-### 更多命令
+## 更多命令
 `obd.sh` 还有很多其他的功能，可以通过`obd.sh --help` 来发现，下面列出一些常用的功能：
 
 | 功能                                | 描述                                                  |
