@@ -47,7 +47,7 @@ git remote set-url --push upstream no_push
 # 确认远程分支有效
 git remote -v
 ```
-### 4：创建新分支
+### 4. 创建新分支
 ```
 # 更新本地 master 分支。 
 new_branch_name={issue_xxx} # 设定分支名，建议直接使用issue+id的命名
@@ -57,9 +57,9 @@ git checkout master
 git rebase upstream/master
 git checkout -b $new_branch_name
 ```
-### 5：开发
+### 5. 开发
 在新建的分支上完成开发
-### 6：提交代码
+### 6. 提交代码
 ```
 # 检查本地文件状态
 git status
@@ -74,7 +74,7 @@ git fetch upstream
 git rebase upstream/master
 git push -u origin $new_branch_name
 ```
-### 7：创建 PR
+### 7. 创建 PR
 1.  访问您 Fork 的仓库。 
 2.  单击 {new_branch_name} 分支旁的 Compare & pull request 按钮。
 ### 8. 签署 CLA 协议
