@@ -27,7 +27,7 @@ OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期�
 ### 2. 配置本地环境变量
 ```
 working_dir=$HOME/workspace # 定义工作目录
-user={GitHub账户名} # 定义github用户名
+user={GitHub账户名} # 和github上的用户名保持一致
 ```
 ### 3. 克隆代码
 ```
