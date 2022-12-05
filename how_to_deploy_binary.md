@@ -4,18 +4,18 @@ In this article, we describe a method to deploy OceanBase compiled by source cod
 
 # Getting Started
 
-
-
-obd.sh is an OceanBase deploy tool in source code (tools/deploy/) from version 4.0. You can refer to `obd.sh --help` for all commands it supports. Below is an example of deploying OceanBase by obd.sh.
+obd.sh is an OceanBase deploy tool in source code (tools/deploy/) from version 4.0. You can refer to `obd.sh --help` for all commands it supports. Below is an example of deploying OceanBase after compile by obd.sh.
 
 ```bash
-yum install -y libtool libaio
-cd /your/oceanbase/source/tools/deploy
-./obd.sh prepare -p /your/deploy/home/path
+yum install -y yum-utils
+yum-config-manager --add-repo https://mirrors.aliyun.com/oceanbase/OceanBase.repo
+yum install -y libtool libaio obclient
+# go to your oceanbase source code directory and it's subdirectory `tools/deploy`
+cd `/your/oceanbase/source/tools/deploy`
+# `/your/deploy/home/path` is the directory to deploy oceanbase cluster
+./obd.sh prepare -p `/your/deploy/home/path`
 ./obd.sh deploy -c single.yaml
 ```
-
-
 
 `libtool` is a dependence of deploy tool and `libaio` is a runtime dependence of OceanBase.
 
@@ -25,13 +25,20 @@ The command `obd.sh prepare` will copy `observer` binary file (either build_debu
 
 `obd.sh deploy` use the specific config file which is single.yaml in the example above to deploy OceanBase by obd.  The observer process is running under the path specified by config file while deploy success.
 
-> If something wrong while `prepare`, you can ignore it.
+If something wrong while `prepare` as below, you can ignore it.
 
-# How does obd.sh work
+```
++ '[' -f /project/github/oceanbase/tools/deploy/../..//deps/oblib/src/lib/compress/liblz4_1.0.la ']'
++ libtool --mode=install cp /data/wangyunlai.wyl/project/github/oceanbase/tools/deploy/../..//rpm/.dep_create/lib/libstdc++.so.6 /project/github/oceanbase/tools/deploy/lib
+libtool: install: cp /project/github/oceanbase/tools/deploy/../..//rpm/.dep_create/lib/libstdc++.so.6 /project/github/oceanbase/tools/deploy/lib/libstdc++.so.6
+cp: cannot stat '/project/github/oceanbase/tools/deploy/../..//rpm/.dep_create/lib/libstdc++.so.6': No such file or directory
++ libtool --mode=install cp /project/github/oceanbase/tools/deploy/../..//deps/oblib/src/lib/profile/obperf /project/github/oceanbase/tools/deploy/tools/
+libtool: install: cp /project/github/oceanbase/tools/deploy/../..//deps/oblib/src/lib/profile/obperf /project/github/oceanbase/tools/deploy/tools/obperf
+cp: cannot stat '/project/github/oceanbase/tools/deploy/../..//deps/oblib/src/lib/profile/obperf': No such file or directory
+```
 
-obd.sh is a script to help developers deploy and debug OceanBase. It rely on `copy.sh` and `obd` to work.  The function of `copy.sh` (tools/deploy/copy.sh) is copy files to current directory, such as observer binary file compiled by source code and other components. [obd](https://github.com/oceanbase/obdeploy) is a terminal tool to deploy and manage OceanBase cluster.
 
-# Frequently used commands of obd.sh
+# Frequently used commands
 
 obd.sh has many functions and you can refer to `obd.sh --help` to see them. Below is some frequently used commands.
 
@@ -49,8 +56,6 @@ obd.sh has many functions and you can refer to `obd.sh --help` to see them. Belo
 | drop_tenant [-n DEPLOY_NAME]           | Delete a tenant.                                             |
 | mysqltest [-n DEPLOY_NAME]             | Run mysqltest.                                               |
 
- # FAQ
+# How does obd.sh work
 
-Q: Got error after deploy  `[ERROR] /bin/sh: obclient: command not found`
-
-A：Install `obclient`. `yum install -y obclient`
+obd.sh is a script to help developers deploy and debug OceanBase. It rely on `copy.sh` and `obd` to work.  The function of `copy.sh` (tools/deploy/copy.sh) is copy files to current directory, such as observer binary file compiled by source code and other components. [obd](https://github.com/oceanbase/obdeploy) is a terminal tool to deploy and manage OceanBase cluster.
