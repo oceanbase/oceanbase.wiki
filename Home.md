@@ -1,84 +1,31 @@
-# What is OceanBase Database
+Welcome to OceanBase Wiki! 
 
-OceanBase Database is a native distributed relational database. It is developed entirely by Ant Group. OceanBase Database is built on a common server cluster. Based on the Paxos protocol and its distributed structure, OceanBase Database provides high availability and linear scalability. OceanBase Database is not dependent on specific hardware architectures.
+If you have a bug or an idea, read the [contributing guidelines](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase ) before opening an issue.
 
-OceanBase Database has these features:
+If you are willing to tackle some open issues, try on some [good first issues](https://github.com/oceanbase/oceanbase/contribute). 
 
-- High availability
-    
-    Single server failure recovers automatically. OceanBase Database supports cross-city disaster tolerance for multiple IDCs and zero data loss. OceanBase Database meets the financial industry Level 6 disaster recovery standard (RPO=0, RTO<=30 seconds).
-- Linear scalability
-    
-    OceanBase Database scales transparently to applications and balances the system load automatically. Its cluster can contain more than 1500 nodes. The data volume can reach petabytes. The records in a single table can be more than a trillion rows.
-- Highly compatible with MySQL
-    
-    OceanBase Database is compatible with MySQL protocol and syntax. You can access to OceanBase Database by using MySQL client.
-- High performance
-    
-    OceanBase Database supports quasi memory level data change and exclusive encoding compression. Together with the linear scalability, OceanBase Database provides high performance.
-- Low cost
-    
-    OceanBase Database uses PC servers and cheap SSDs. Its high storage compression ratio and high performance also reduce the storage and computing cost.
-- Multi-tenancy
-    
-    OceanBase Database supports native multi-tenancy architecture. One cluster supports multiple businesses. Data is isolated among tenants. This reduces the deployment, operation, and maintenance costs.
+## Developer Documentation
+The links below provide access to the OceanBase developer documents.
+#### Developer Tutorials
+We hope these tutorials can help you get started with OceanBase. 
 
-OceanBase Database supports the entire core business of Alipay and the core systems of hundreds of financial institutions, such as banks and insurance companies.
+- [OceanBase Native Distributed Database Kernel Hands-on from 0 to 1 (Basic Edition)](https://github.com/oceanbase/kernel-quickstart/tree/V1.0.0/zh-CN) 
+- [OceanBase Native Distributed Database Kernel Hands-on from 0 to 1 (Advanced Edition)](https://github.com/oceanbase/kernel-advanced/tree/V1.0.0/zh-CN)
+#### Developer Blogs
+If you are ready to deeply dive OceanBase source code, [OceanBase Database Source Code Interpretation](https://open.oceanbase.com/blog/1100222) will be good stuff to help you.
+## User Documentation
+The links below provide access to the OceanBase user documents.
 
-## Quick start
-
-Refer to the [Get Started guide](https://open.oceanbase.com/quickStart) to try out OceanBase Database.
-
-## Documentation
-
-- English (Coming soon)
-- [Simplified Chinese](https://open.oceanbase.com/docs) (简体中文)
-
-## Supported clients
-
-- [OBClient](https://github.com/oceanbase/obclient)
-- [MySQLClient](https://dev.mysql.com/downloads/)
-
-## Licencing
-
-OceanBase Database is under [MulanPubL - 2.0](http://license.coscl.org.cn/MulanPubL-2.0) license. You can freely copy and use the source code. When you modify or distribute the source code, please obey the MulanPubL - 2.0 license.
-
-## OS compatibility list
-
-| OS | Ver. | Arch | Compilable | Package Deployable | Compiled Binary Deployable | Mysqltest Passed |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Alibaba Cloud Linux | 2.1903 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| Arch | Rolling | x86_64 | ✅ | ❌ | ❌ | ❌ |
-| CentOS | 7.2, 8.3 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| Debian | 9.8, 10.9 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| Fedora | 33 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| MacOS | any | x86_64 | ❌ | ❌ | ❌ | ❌ |
-| openSUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| OpenAnolis | 8.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| SUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| TencentOS | 3.1 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-| UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
-
+- [OceanBase Documentation](https://en.oceanbase.com/docs/community-observer-en-10000000000829647)
+- [OceanBase Tutorials](https://github.com/oceanbase/tutorials-doc/tree/V1.0.0/zh-CN)
+## OceanBase Roadmap
+![image.png](https://camo.githubusercontent.com/adc3b4a47bd220d7da2d899d13377cd30d185ebb241697c608b907802cf1ea52/68747470733a2f2f63646e2e6e6c61726b2e636f6d2f79757175652f302f323032322f706e672f32353832303435342f313636373336393837333631332d34343935373638322d373666652d343263322d623463372d3933353665643562333566302e706e67)
+Link: [4.0.0 function list](https://github.com/oceanbase/oceanbase/milestone/3)
 ## Contributing
-See [How to contribute](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase) for details
-
+OceanBase welcomes everyone to contribute code to the community. If you are interested in contributing code to OceanBase, please start from [here](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase).
 ## Support
 
-In case you have any problems when using OceanBase Database, welcome reach out for help:
-
-- [GitHub Issue](https://github.com/oceanbase/oceanbase/issues)
-- [Official Website](https://open.oceanbase.com/)
-
-## Community
-
- - [Forum](https://open.oceanbase.com/answer)
- - [DingTalk 33254054](https://h5.dingtalk.com/circle/healthCheckin.html?corpId=ding0e936c01b36c156d60c3ef38bbf6dadc&594d9=30470&cbdbhh=qwertyuiop&origin=1)
- - [Wechat oceanbasecommunity](https://gw.alipayobjects.com/zos/oceanbase/0a69627f-8005-4c46-be1f-aac7a2b85c13/image/2022-03-01/85d42796-4e22-463a-9658-57402d7b9bc3.png)
- - [oceanbase.slack](https://oceanbase.slack.com/)
- - Mailist [Comming soon]
-
-
-## Roadmap
-
-Please refer to [Roadmap](https://github.com/oceanbase/oceanbase/wiki/roadmap) for details. 
+- [Home page (Simplified Chinese)](https://open.oceanbase.com)
+- [Forum (Simplified Chinese)](https://ask.oceanbase.com/)
+- [DingTalk (Simplified Chinese)](https://h5.dingtalk.com/circle/healthCheckin.html?corpId=ding12cfbe0afb058f3cde5ce625ff4abdf6&53108=bb418&cbdbhh=qwertyuiop&origin=1)
+- [WeChat (Simplified Chinese)](https://gw.alipayobjects.com/zos/oceanbase/0a69627f-8005-4c46-be1f-aac7a2b85c13/image/2022-03-01/85d42796-4e22-463a-9658-57402d7b9bc3.png)
