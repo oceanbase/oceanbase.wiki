@@ -1,3 +1,15 @@
+# 序
+OceanBase 是一个分布式的C++应用, 相对拥有丰富工具的其他语言(如java, go)的应用来说, 开发, 调试和测试会变的复杂, 给开发者带来更多的门槛, 《OceanBase开发者手册》 帮助开发者如何更简单更快速的参与到OceanBase 的研发中, 帮助开发者快手上手OceanBase 内核研发.
+
+1. [如何编译OceanBase源码](https://github.com/oceanbase/oceanbase/wiki/Compile_CN)
+2. [如何设置IDE开发环境](https://github.com/oceanbase/oceanbase/wiki/Set_IDE_CN)
+3. [如何部署编译binary](https://github.com/oceanbase/oceanbase/wiki/Deploy_CN)
+4. [如何部署docker](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker_CN)
+5. [如何调试OceanBase](https://github.com/oceanbase/oceanbase/wiki/Debug_CN)
+6. [如何运行测试](https://github.com/oceanbase/oceanbase/wiki/Test_CN)
+7. [如何成为OceanBase Contributor](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN)
+
+​
 # 如何源码编译OceanBase
 本文描述如何从源码编译OceanBase数据库
 

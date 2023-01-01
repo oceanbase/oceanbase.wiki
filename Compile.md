@@ -1,4 +1,17 @@
-The article is a guidance about how to build OceanBase source code. 
+# Preface
+
+There are a lot of tools to make it easy to develop, debug, test in Java, Go, Python etc, but OceanBase is one of distributed C++ databases, it is more difficult to be developed, debugged and tested than the application which is being implemented by Java, Scala, Go etc. Here is the OceanBase Developer Guideline, which tell developers how to compile, setup, debug and test,  provide one quick start way for developers:
+
+1. [How to compile?](https://github.com/oceanbase/oceanbase/wiki/Compile)
+2. [How to setup IDE?](https://github.com/oceanbase/oceanbase/wiki/Set_IDE)
+3. [How to deploy?](https://github.com/oceanbase/oceanbase/wiki/Deploy)
+4. [How to deploy with docker?](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker)
+5. [How to debug?](https://github.com/oceanbase/oceanbase/wiki/Debug)
+6. [How to run tests?](https://github.com/oceanbase/oceanbase/wiki/Test)
+7. [How to contribute?](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase)
+
+# Abstract
+This document will show how to compile OceanBase.
 
 ## OS compatibility list
 
@@ -15,8 +28,8 @@ The article is a guidance about how to build OceanBase source code.
 | Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 
+## How to compile
 
-## How to build
 This document will show how to build oceanbase. 
 
 ### Preparation

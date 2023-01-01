@@ -1,8 +1,11 @@
-# Contributing
-* [English](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase)
-* [简体中文](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN)
+# Developer Documentation
+* [English](https://github.com/oceanbase/oceanbase/wiki/Compile)
+* [简体中文](https://github.com/oceanbase/oceanbase/wiki/Compile_CN)
+# Developer Tutorials
+* [中文基础版](https://github.com/oceanbase/kernel-quickstart/tree/V1.0.0/zh-CN) 
+* [中文进阶版](https://github.com/oceanbase/kernel-advanced/tree/V1.0.0/zh-CN)
 # Community
 * [oceanbase.slack](https://oceanbase.slack.com/)
 * [Forum (Simplified Chinese)](https://ask.oceanbase.com/)
 * [DingTalk 33254054 (Simplified Chinese)](https://h5.dingtalk.com/circle/healthCheckin.html?corpId=ding12cfbe0afb058f3cde5ce625ff4abdf6&53108=bb418&cbdbhh=qwertyuiop&origin=1)
-* [WeChat (Simplified Chinese)](https://gw.alipayobjects.com/zos/oceanbase/0a69627f-8005-4c46-be1f-aac7a2b85c13/image/2022-03-01/85d42796-4e22-463a-9658-57402d7b9bc3.png)
+* [WeChat (Simplified Chinese)](https://cdn.nlark.com/yuque/0/2022/png/106206/1669169298516-0133f3d8-7a5a-4893-a59f-55d42d92a35a.png?x-oss-process=image%2Fresize%2Cw_675%2Climit_0)

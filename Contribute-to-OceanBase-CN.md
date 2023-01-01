@@ -7,12 +7,13 @@ OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期�
 2. [代码贡献流程](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN#%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E4%B8%80%E4%B8%AA%E5%90%88%E9%80%82issue)
 
 对于问题修复，新增功能的贡献者，除了上述的内容，还建议阅读：
-1. [如何编译](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code-CN)
-2. [如何部署编译产生的ObServer](https://github.com/oceanbase/oceanbase/wiki/Deploy-Compiled-ObServer-CN)
-3. 如何进行测试验证
-4. 如何进行问题调试
-5. OceanBase源码解读；(高阶）
-6. 如何配置IDE；（高阶）
+1. [如何编译OceanBase源码](https://github.com/oceanbase/oceanbase/wiki/Compile_CN)
+2. [如何设置IDE开发环境](https://github.com/oceanbase/oceanbase/wiki/Set_IDE_CN)
+3. [如何部署编译binary](https://github.com/oceanbase/oceanbase/wiki/Deploy_CN)
+4. [如何部署docker](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker_CN)
+5. [如何调试OceanBase](https://github.com/oceanbase/oceanbase/wiki/Debug_CN)
+6. [如何运行测试](https://github.com/oceanbase/oceanbase/wiki/Test_CN)
+7. [如何成为OceanBase Contributor](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase-CN)
 
 ## 如何找到一个合适issue
 * 通过[good first issue](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)标签可以找到适合新手入门的issue
