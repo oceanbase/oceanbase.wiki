@@ -20,7 +20,6 @@ The number of OceanBase code is pretty huge and OceanBase can't be compiled unde
 # config ccls on remote server
 
 **Attention**
-文中的 `/path/to` 目录仅为示例，需根据实际目录进行替换。
 The following `/path/to` just means the path example, please replace it with real path. 
 
 ## Introduction
@@ -158,22 +157,29 @@ The source code has been located in the remote machine, it is easy to setup debu
 
 ### installation
 Download and install the Remote plugin from the VSCode extension store.
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672226833170-8961a1e0-f3e0-46c4-9f06-43cb9c2f77ca.png)
 
 ### Usage
 **NOTE**：Make sure the connection between the local machine and the remote machine is fine. 
 After installation the plugin, there is one icon in the left bottom corner of VSCode. 
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672226909238-32d44036-7899-4657-a4b7-beedd8ae5ca4.png)
 
 Press the icon and select `Connect to Host`, or press shortkey `ctrl+shift+p` and select `Remote-SSH:Connect to Host`:
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672226980519-43e24803-1339-4f74-8535-17f74745aa66.png)
 
 Input user@remote_ip in the input frame, VSCode will create one new window, please input password in the new window:
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370147275-84803eae-af92-4fbd-98c6-109874d9c976.png)
+
 After input the password, VSCode will connect the remote server, it is ready to open the remote machine's file or directory. 
 
 If use the specific port, please choose `Add New SSH Host`, then input ssh command, then choose one configuration file to sore the ssh configuration. 
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370296656-9e259c94-e273-4c0b-ab8d-b4e5ab81e4fd.png)
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370232586-90efcd62-03d8-4465-b18c-cc8c009f98cf.png)
 After that, the configured machines can be found in the `Connect to Host`. 
 
@@ -182,18 +188,21 @@ Password need to be input everytime, if want to skip this action, please configu
 ## C/C++ plugin
 
 C/C++ plugin can be download and install in VSCode extension store in the case of simple scenarios:
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370378234-b1d264f7-f34a-47e0-b7aa-5b352af9e3dd.png)
 C/C++ plugin can automatically code completion and syntax highlighting, but this plugin failed to build index for OceanBase, it is hard to jump the symbol of OceanBase. 
 
 ## ccls plugin
 
 ### Install ccls plugin
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370482529-0007fae8-8e24-42ed-b14b-e163f89d40a0.png)
 
 if ccls will be used, suggest to uninstall C/C++ plugin. 
 
 ### Configure ccls plugin
 1. press the setting icond and choose **Extension Settings**
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370602812-710cb0aa-dc18-44f2-8b65-7291412758b8.png)
 
 2. find the setting Ccls>Clang.Resource Dir ，set ccls clang path `ccls.clang.resourceDir`为`/path/to/clang+llvm-11.1.0-x86_64-linux-gnu-ubuntu-16.04/lib/clang/11.1.0`
@@ -226,12 +235,15 @@ sh build.sh ccls --init
 After that, compile_commands.json can be found in the directory of code_path_of_oceanbase.
 
 After finish previous steps, please restart VSCode, the building index precedure can be found at the bottom of VSCode:
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370872215-a995a681-7720-43bb-b690-dab8a11d7fc7.png)
 
 After finish building index, the function's reference and class member can be easily found for any opened file as the following example:
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370997746-11beb619-56c5-46ad-88a3-12ead1780109.png?x-oss-process=image%2Fresize%2Cw_674%2Climit_0)
 
-Recommend set ccls shortkey
+Recommend set ccls shortkey:
+
 ![image](https://cdn.nlark.com/yuque/0/2022/png/106206/1672371098121-0ab7249c-a492-4031-a665-15c0e4e53539.png?x-oss-process=image%2Fresize%2Cw_674%2Climit_0)
 
 ![image](https://cdn.nlark.com/yuque/0/2022/png/106206/1672371282152-9295a833-b8b4-4a40-ac60-9a88490007b8.png)

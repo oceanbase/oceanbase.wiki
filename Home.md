@@ -28,10 +28,10 @@ OceanBase is a distributed relational SQL database built from scratch. It is hig
 
 ## Developer Documentation
 If you have a bug or an idea, read the [contributing guidelines](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase ) before opening an issue.
-If you are willing to tackle some open issues, try on some [good first issues](https://github.com/oceanbase/oceanbase/contribute).
+If you are willing to tackle some open issues, try on some [good first issues](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
 The links below provide access to the OceanBase developer documents.
-- [OceanBase Developer Document](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code) 
-- [OceanBase开发者手册](https://github.com/oceanbase/oceanbase/wiki/Build-from-source-code-CN)
+- [OceanBase Developer Document](https://github.com/oceanbase/oceanbase/wiki/Compile) 
+- [OceanBase开发者手册](https://github.com/oceanbase/oceanbase/wiki/Compile_CN)
 
 #### Developer Tutorials
 We hope these tutorials can help you get started with OceanBase.

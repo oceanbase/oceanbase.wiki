@@ -158,30 +158,40 @@ ccls --version
 
 ### 安装
 只需要在VSCode的扩展商店下载 Remote Development 插件即可。
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672226833170-8961a1e0-f3e0-46c4-9f06-43cb9c2f77ca.png)
 
 ### 使用
 **NOTE**：需要保证本机能够通过ssh远程连接服务器
 安装并启用插件后，VSCode 左下角会出现一个图标：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672226909238-32d44036-7899-4657-a4b7-beedd8ae5ca4.png)
 
 点击该图标，选择`Connect to Host`命令；或者按`ctrl+shift+p`弹出命令搜索框，搜索 remote，选择 `Remote-SSH:Connect to Host` 命令：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672226980519-43e24803-1339-4f74-8535-17f74745aa66.png)
 
 在弹出的搜索框里输入 用户名@主机ip，VSCode 将打开一个新窗口，该窗口会提示你输入密码：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370147275-84803eae-af92-4fbd-98c6-109874d9c976.png)
+
 输入后 VSCode 将连接到远程服务器，只需要打开指定的文件或文件夹即可远程编辑/查看文件了。
 
 如果需要指定端口，可以选择`Add New SSH Host`选项，然后直接输入 ssh 命令，并选择更新到某个配置文件：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370296656-9e259c94-e273-4c0b-ab8d-b4e5ab81e4fd.png)
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370232586-90efcd62-03d8-4465-b18c-cc8c009f98cf.png)
+
 此后，在`Connect to Host`命令窗口中就能看到在配置文件里进行过配置的服务器列表。
 
 如果不想每次连接都重新输入密码，可以配置ssh远程免密登录。
 
 ## C/C++插件
 在轻量使用的场景下你可以选择直接安装 VSCode 扩展商店中的 C/C++ 系列插件：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370378234-b1d264f7-f34a-47e0-b7aa-5b352af9e3dd.png)
+
 安装后能够实现部分的代码补全和函数跳转工作，但对于OBServer这样体量的代码来说，使用该插件无法很好的构建索引，实现完整准确的代码补全/解释/跳转等任务。
 如果C/C++系列插件所提供的能力已经满足你的需求，你可以不用进行下面的 ccls 配置。
 
@@ -195,6 +205,7 @@ ccls --version
 
 ### 配置ccls 插件
 1. 单机设置图标，选择 **Extension Settings**
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370602812-710cb0aa-dc18-44f2-8b65-7291412758b8.png)
 
 2. 下滑找到 Ccls>Clang.Resource Dir ，设置ccls的clang补全路径`ccls.clang.resourceDir`为`/path/to/clang+llvm-11.1.0-x86_64-linux-gnu-ubuntu-16.04/lib/clang/11.1.0`
@@ -232,13 +243,17 @@ sh build.sh ccls --init
 
 
 以上步骤全部完成后需要重启 VSCode，重启后可以看到VSCode底部出现ccls的索引构建进度：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370872215-a995a681-7720-43bb-b690-dab8a11d7fc7.png)
+
 索引构建完成后，点开任意文件，可以看到函数的引用、类的使用/重载等信息。
 
-建议设置ccls 快捷键
+建议设置ccls 快捷键:
+
 ![image](https://cdn.nlark.com/yuque/0/2022/png/106206/1672371098121-0ab7249c-a492-4031-a665-15c0e4e53539.png?x-oss-process=image%2Fresize%2Cw_674%2Climit_0)
 
 ![image](https://cdn.nlark.com/yuque/0/2022/png/106206/1672371282152-9295a833-b8b4-4a40-ac60-9a88490007b8.png)
 
 以函数被引用次数为例，可以点开弹出小窗显示具体引用位置 也可以使用快捷键跳转到symbol 定义处：
+
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370997746-11beb619-56c5-46ad-88a3-12ead1780109.png?x-oss-process=image%2Fresize%2Cw_674%2Climit_0)

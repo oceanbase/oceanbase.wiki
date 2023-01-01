@@ -18,7 +18,7 @@ This document will demostrate how to debug OceanBase.
 
 If the cluster is being deployed according to this document [How to deploy?](https://github.com/oceanbase/oceanbase/wiki/Deploy), please do as the following command:
 ```
-cd {your_oceanbase_project}/tools/deploy # 进入项目目录下的tools/deploy目录
+cd {your_oceanbase_project}/tools/deploy 
 ./obd.sh gdb
 ```
 
