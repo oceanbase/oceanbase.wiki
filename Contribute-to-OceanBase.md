@@ -39,12 +39,12 @@ user={GitHub account} # please make sure the user's name is same as GitHub accou
 mkdir -p $working_dir
 cd $working_dir
 git clone git@github.com:$user/oceanbase.git
-# Or: git clone https://github.com/$user/oceanbase.git
+# Or: git clone https://github.com/$user/oceanbase
 
 # add upstream branch
 cd $working_dir/oceanbase
 git remote add upstream git@github.com:oceanbase/oceanbase.git
-# or: git remote add upstream https://github.com/oceanbase/oceanbase.git
+# or: git remote add upstream https://github.com/oceanbase/oceanbase
 
 # set no_push for upstream branch
 git remote set-url --push upstream no_push
