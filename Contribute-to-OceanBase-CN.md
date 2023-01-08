@@ -35,12 +35,12 @@ user={GitHub账户名} # 和github上的用户名保持一致
 mkdir -p $working_dir
 cd $working_dir
 git clone git@github.com:$user/oceanbase.git
-# 也可以使用: git clone https://github.com/$user/oceanbase.git
+# 也可以使用: git clone https://github.com/$user/oceanbase
 
 # 添加上游分支
 cd $working_dir/oceanbase
 git remote add upstream git@github.com:oceanbase/oceanbase.git
-# 或: git remote add upstream https://github.com/oceanbase/oceanbase.git
+# 或: git remote add upstream https://github.com/oceanbase/oceanbase
 
 # 为上游分支设置 no_push
 git remote set-url --push upstream no_push
