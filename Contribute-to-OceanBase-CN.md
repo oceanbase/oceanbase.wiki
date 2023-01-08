@@ -82,6 +82,8 @@ git status
 # 添加您希望提交的文件
 # 如果您希望提交所有更改，直接使用 `git add .`
 git add <file> ... 
+# 为了让 github 自动将 pull request 关联上 github issue, 
+# 建议 commit message 中带上 "fixed #{issueid}", 其中{issueid} 为issue 的id, 
 git commit -m "commit-message: update the xx"
 
 # 在开发分支执行以下操作
