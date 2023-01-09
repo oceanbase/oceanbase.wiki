@@ -47,8 +47,9 @@ The links below provide access to the OceanBase user documents.
 - [OceanBase Documentation](https://en.oceanbase.com/docs/community-observer-en-10000000000829647)
 - [OceanBase Tutorials](https://github.com/oceanbase/tutorials-doc/tree/V1.0.0/zh-CN)
 ## OceanBase Roadmap
-![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1660643534293-a5f53258-a9ac-462c-b9fd-9832901853c2.png#clientId=u5d9acd3a-25ad-4&crop=0&crop=0&crop=1&crop=1&from=paste&height=352&id=u0f71535e&margin=%5Bobject%20Object%5D&name=image.png&originHeight=528&originWidth=1683&originalType=binary&ratio=1&rotation=0&showTitle=false&size=719961&status=done&style=none&taskId=u676e97dd-1309-42b9-b380-a423c27199c&title=&width=1122)
-Link: [Release Note](https://github.com/oceanbase/oceanbase/releases)
+![image.png](https://cdn.nlark.com/yuque/0/2022/png/25820454/1667369873613-44957682-76fe-42c2-b4c7-9356ed5b35f0.png)
+
+Link: [4.0.0 function list](https://github.com/oceanbase/oceanbase/milestone/3)
 
 ## Contributing
 OceanBase welcomes everyone to contribute code to the community. If you are interested in contributing code to OceanBase, please start from [here](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase).
