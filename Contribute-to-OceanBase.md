@@ -1,67 +1,66 @@
-# OceanBase Contributing Guideline
+# OceanBase Contributing Guidelines
 
-OceanBase welcomes any type of contribution to the community; Contributing to OceanBase doesn't just mean writing code. Helping new users on the Dingtalk group, Slack group or StackOverflow, testing releases and improving document are also welcome.  if you are interested in contributing code to OceanBase, I hope you can follow the following steps before writing code:
+Thank you for considering contributing to OceanBase.
 
-## Preparing to contribute code changes
+We welcome any type of contribution to the OceanBase community. You can contribute code, help our new users in the DingTalk group (Group No.: 33254054), [Slack group](https://join.slack.com/t/oceanbase-ce/shared_invite/zt-1e25oz3ol-lJ6YNqPHaKwY_mhhioyEuw) or in [StackOverflow](https://stackoverflow.com/search?q=oceanbase&s=4b3eddc8-73a2-4d90-8039-95fcc24e6450), test releases, or improve our documentation.
 
-Suggest new contributors spend a little time on the Developer Guide of OceanBase:
+If you are interested in contributing code to OceanBase, please read the following guidelines and follow the steps.
 
-   * [How to compile?](https://github.com/oceanbase/oceanbase/wiki/Compile)
-   * [How to setup IDE?](https://github.com/oceanbase/oceanbase/wiki/Set_IDE)
-   * [How to deploy?](https://github.com/oceanbase/oceanbase/wiki/Deploy)
-   * [How to deploy with docker?](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker)
-   * [How to debug?](https://github.com/oceanbase/oceanbase/wiki/Debug)
-   * [How to run tests?](https://github.com/oceanbase/oceanbase/wiki/Test)
+## Before you start
 
-## Find one suitable issue
+As a new contributor, we suggest that you spend some time going through the following documents first before you start:
 
-There are a lot of issues which are related to some errors of document, comments, logging and some other error messages, suggest new contributors start to work with this kind of issues.
+- [How to compile?](https://github.com/oceanbase/oceanbase/wiki/Compile)
+- [How to set up IDE?](https://github.com/oceanbase/oceanbase/wiki/Set_IDE)
+- [How to deploy?](https://github.com/oceanbase/oceanbase/wiki/Deploy)
+- [How to deploy with Docker?](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker)
+- [How to debug?](https://github.com/oceanbase/oceanbase/wiki/Debug)
+- [How to run tests?](https://github.com/oceanbase/oceanbase/wiki/Test)
 
-* Find [good first issue](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) from github.
-* If there is no a suitable issue, you can create a new issue.
-If you find one suitable issue, please answer `/assign` to assign this issue to yourself in the issue topic and add `developing` tag, which means this issue is being developed.
+## Start off with the right issue
 
-## Contributing code changes
+As a new contributor, you can start off by looking through our [good first issues](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). If none of them feels right for you, you can create a new issue when you find one. If you find an issue for you, please assign this issue to yourself in the issue topic and add the _developing_ label to indicate that this issue is being developed.
 
-Here is an example under CentOS 7.
+## Contribute code changes
 
-### 1. Fork OceanBase Repository
+Here is an example in the CentOS 7 environment.
 
-1.  Visit [OceanBase GitHub](https://github.com/oceanbase/oceanbase).
-2.  Press Fork button to fork one branch for being developed. 
+1. Fork the OceanBase repository.
+   1. Visit the [OceanBase GitHub repository](https://github.com/oceanbase/oceanbase).
+   2. Click the **Fork** button in the upper-right corner to fork one branch.
 
-### 2. Config local environment
+2. Configure the local environment.
 
 ```
-working_dir=$HOME/workspace # define the working directory
-user={GitHub account} # please make sure the user's name is same as GitHub account
+working_dir=$HOME/{your_workspace} # Define the working directory of your choice. 
+user={github_account} # Make sure the user name is the same as your GitHub account. 
 ```
 
-### 3. git clone the code
+3. Git clone the code.
 
 ```
 mkdir -p $working_dir
 cd $working_dir
 git clone git@github.com:$user/oceanbase.git
-# Or: git clone https://github.com/$user/oceanbase
+# Or choose: git clone https://github.com/$user/oceanbase
 
-# add upstream branch
+# Add the upstream branch.
 cd $working_dir/oceanbase
 git remote add upstream git@github.com:oceanbase/oceanbase.git
-# or: git remote add upstream https://github.com/oceanbase/oceanbase
+# Or choose: git remote add upstream https://github.com/oceanbase/oceanbase
 
-# set no_push for upstream branch
+# Set no_push for the upstream branch.
 git remote set-url --push upstream no_push
 
-# check upstream works fine
+# Check if the upstream works as expected.
 git remote -v
 ```
 
-### 4. create new branch
+4. Create a new branch.
 
 ```
-# checkout local master 
-new_branch_name={issue_xxx} # define branch's name，suggest the branch's name is issue+id
+# Check out the local master.
+new_branch_name={issue_id} # Define the branch name. It is recommended that you use {issue+id} for the branch name. 
 cd $working_dir/oceanbase
 git fetch upstream
 git checkout master
@@ -69,43 +68,31 @@ git rebase upstream/master
 git checkout -b $new_branch_name
 ```
 
-### 5. developing
-
-Finish all developing tasks in the new branch, including finish testing tasks.
-
-### 6. submit changes to contributor's branch
+5. Finish all the developing tasks in the new branch, including the testing tasks.
+6. Submit changes to your branch.
 
 ```
-# check local status
+# Check the local status.
 git status
 
-# add files to be submit
-# Directly add all changes by `git add .`
+# Add files for submission.
+# Directly add all changes using `git add .`
 git add <file> ... 
-# In order to make the pull request automatically related to the issue, 
-# suggest the commit message contains "fixed #{issueid}", {issueid} is the issue id. 
-git commit -m "fixed #xxxx: update the xx"
+# In order to relate the pull request automatically to the issue, 
+# it is recommended that the commit message contain "fixed #{issue_id}". 
+git commit -m "fixed #{issue_id}: {your_commit_message}"
 
-# Sync upstream before push
+# Sync upstream before push.
 git fetch upstream
 git rebase upstream/master
 git push -u origin $new_branch_name
 ```
 
-### 7. create Pull Request
-1.  Visit contributor's Fork repository
-2.  Press the `Compare & pull request` button beside the {new_branch_name}  to create one Pull Request. 
+7. Create a pull request.
+   1. Visit your fork repository.
+   2. Click the **Compare & pull request** button next to the {new_branch_name} to create a pull request.
+8. Sign the [Contributor License Agreement (CLA)](https://cla-assistant.io/oceanbase/oceanbase) aggreement. The workflow can continue only after you sign the CLA aggreement.
 
-### 8. Sign CLA aggreement
-Sign [Contributor License Agreement (CLA)](https://cla-assistant.io/oceanbase/oceanbase);
-The workflow can't be go further untill contributor sign the [CLA](https://cla-assistant.io/oceanbase/oceanbase)
+![CLA](https://user-images.githubusercontent.com/5435903/204097095-6a19d2d1-ee0c-4fb6-be2d-77f7577d75d2.png#crop=0&crop=0&crop=1&crop=1&from=url&id=Mmj8a&margin=%5Bobject%20Object%5D&originHeight=271&originWidth=919&originalType=binary&ratio=1&rotation=0&showTitle=false&status=done&style=none&title=)
 
-![image](https://user-images.githubusercontent.com/5435903/204097095-6a19d2d1-ee0c-4fb6-be2d-77f7577d75d2.png)
-
-### 9. code review and merge
-
-The reviewer will start to review the pull request, normally reviewer will give several comments, the contributor will do some modification according to the reviewer's comments.
-After the reviewer approves the pull request, the system will automatically run CI testing and pressure testing, if everything is fine, the pull request will be merged into OceanBase.
-
-### 10. Configurations
-Right now, the contributing task has been finished, configurations, you become one of the OceanBase contributors.
+After you submit your updates, OceanBase will review and comment if needed. Once we approve your updates, the system will automatically run CI testing and stress testing. If no issues are found in the tests, your updates will be merged. Now you have successfully completed your contribution task and become one of our contributors.
