@@ -55,7 +55,7 @@ Link: [4.0.0 function list](https://github.com/oceanbase/oceanbase/milestone/3)
 OceanBase welcomes everyone to contribute code to the community. If you are interested in contributing code to OceanBase, please start from [here](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase).
 
 ## Support
-- [oceanbase-ce.slack](https://join.slack.com/t/oceanbase-ce/shared_invite/zt-1e25oz3ol-lJ6YNqPHaKwY_mhhioyEuw)
+- [oceanbase.slack](https://join.slack.com/t/oceanbase/shared_invite/zt-1e25oz3ol-lJ6YNqPHaKwY_mhhioyEuw)
 - [Home page (Simplified Chinese)](https://open.oceanbase.com)
 - [Forum (Simplified Chinese)](https://ask.oceanbase.com/)
 - [DingTalk (Simplified Chinese)](https://h5.dingtalk.com/circle/healthCheckin.html?corpId=ding12cfbe0afb058f3cde5ce625ff4abdf6&53108=bb418&cbdbhh=qwertyuiop&origin=1)
