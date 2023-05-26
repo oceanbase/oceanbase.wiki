@@ -21,7 +21,7 @@ OceanBase 社区热情欢迎每一位对数据库技术热爱的开发者，期�
 
 * 通过[good first issue](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)标签可以找到适合新手入门的issue
 * 通过`bug`/`new feature`找到当前版本的bug和建议添加的功能
-找到合适的issue之后，可以在issue下回复`/assign` 将issue分配给自己，并添加`developing`标签，这个标签表示当前这个issue在编码开发中
+找到合适的issue之后，可以在issue下回复`/assign` 将issue分配给自己
 
 ## 代码贡献流程
 
