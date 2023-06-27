@@ -24,6 +24,7 @@ This document will show how to compile OceanBase.
 | MacOS | any | x86_64 | ❌ | ❌ | ❌ | ❌ |
 | openSUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | OpenAnolis | 8.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
+| SteamOS | 3.4.8 | x86_64 | ❓ | ✅ | ✅ | ❓ |
 | SUSE | 15.2 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | Ubuntu | 16.04, 18.04, 20.04 | x86_64 | ✅ | ✅ | ✅ | ✅ |
 | UOS | 20 | x86_64 | ✅ | ✅ | ✅ | ✅ |
