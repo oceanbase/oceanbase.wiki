@@ -209,6 +209,13 @@ if ccls will be used, suggest to uninstall C/C++ plugin.
 
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370732194-241c0a40-c7e8-4a24-9ffc-f1c70fbd853b.png)
 
+3. Set config ccls.index.threads. CCLS use 80% of the system cpu cores as the parallelism in default. We can search `threads` in vscode config page and set the number like below.
+
+> As default, oceanbase built in unity mode and it costs more memory than usual case. The system maybe hangs if the parallelism is too high such as 8C 16G system.
+
+![image](https://github.com/oceanbase/oceanbase/assets/5187215/b9fb4dff-79e8-4785-902b-dea8436f2f64)
+
+
 ## Usage
 
 1. git clone the source code from [https://github.com/oceanbase/oceanbase](https://github.com/oceanbase/oceanbase)
