@@ -212,6 +212,13 @@ ccls --version
 
 ![image.png](https://cdn.nlark.com/yuque/0/2022/png/106206/1672370732194-241c0a40-c7e8-4a24-9ffc-f1c70fbd853b.png)
 
+3. 设置 index.threads 配置
+默认情况下，ccls插件的index.threads配置为0，表示ccls将会选取系统CPU核数的80%作为并发数，这里建议修改为一个特定的数字。比如在vscode的配置页面中搜索 `threads`，然后修改为2。
+
+> 对于oceanbase来说，默认使用unity编译，单个并发使用的内存会比较高，在很多环境中，比如8C 16G 的机器，极有可能会卡死，因此建议降低并发数。
+
+![image](https://github.com/oceanbase/oceanbase/assets/5187215/6686a15f-84ba-4336-b227-a7067d538ff1)
+
 ## 使用
 
 1. 从 GitHub 中拉取 OceanBase，GitHub 链接：[https://github.com/oceanbase/oceanbase](https://github.com/oceanbase/oceanbase)
